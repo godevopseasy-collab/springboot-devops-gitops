@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: devops-demo
-          image: docker.io/REPLACE_DOCKERHUB_USERNAME/devops-demo:bootstrap
+          image: docker.io/easygodevops/devops-demo:4d5abfb3ab1b7f2b06fd6c3fd1da880fbdd47531
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080
